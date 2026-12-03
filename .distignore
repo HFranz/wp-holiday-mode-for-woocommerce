@@ -13,3 +13,4 @@ composer.lock
 phpcs.xml.dist
 phpunit.xml
 
+README.md
