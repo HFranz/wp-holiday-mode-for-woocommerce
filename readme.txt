@@ -13,6 +13,8 @@ Set your WooCommerce® shop to holiday mode. Schedule closures and keep customer
 
 == Description ==
 
+![Holiday Mode for WooCommerce](https://ps.w.org/holiday-mode-for-woocommerce/assets/banner-1544x500.png)
+
 WooCommerce® Holiday Mode allows you to temporarily pause your online store during holidays, vacations, maintenance periods, or other planned breaks.
 
 Define a start and end date for your closed period and automatically enable or disable holiday mode. During this time, you can display a prominently visible custom absence message to inform your customers about your temporary closure, return date, or other important information.
