@@ -14,3 +14,5 @@ phpcs.xml.dist
 phpunit.xml
 
 README.md
+/build
+/scripts
